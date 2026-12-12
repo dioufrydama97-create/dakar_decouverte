@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Illustration : Plage de Ngor">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd166"/><stop offset="1" stop-color="#118ab2" stop-opacity=".55"/></linearGradient></defs>
+<rect width="800" height="400" fill="url(#g)"/><circle cx="640" cy="95" r="42" fill="#fff" opacity=".6"/><rect y="160" width="800" height="110" fill="#118ab2"/>
+<path d="M0 190 Q100 170 200 190 T400 190 T600 190 T800 190" stroke="#fff" stroke-width="6" fill="none" opacity=".5"/>
+<path d="M0 270 Q200 240 400 262 T800 250 V400 H0Z" fill="#f6e0a4"/>
+<path d="M560 330 V250" stroke="#3d2b1f" stroke-width="6"/><path d="M510 260 Q560 200 610 260Z" fill="#e63946"/>
+<path d="M100 320 q40 -24 80 0 q-40 14 -80 0Z" fill="#3d2b1f"/></svg>

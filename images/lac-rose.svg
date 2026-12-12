@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Illustration : Lac Rose (Lac Retba)">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f48fb1"/><stop offset="1" stop-color="#fcd5a5" stop-opacity=".55"/></linearGradient></defs>
+<rect width="800" height="400" fill="url(#g)"/><circle cx="640" cy="95" r="42" fill="#fff" opacity=".6"/><rect y="230" width="800" height="170" fill="#f48fb1"/>
+<path d="M0 230 Q200 190 400 230 T800 220 V260 H0Z" fill="#ffffff55"/>
+<path d="M0 235 Q150 150 320 215 T800 190 V240 H0Z" fill="#e0b366"/>
+<g fill="#ffffffcc"><path d="M80 300 l30 -40 l30 40Z"/><path d="M180 320 l25 -32 l25 32Z"/><path d="M560 310 l35 -45 l35 45Z"/></g></svg>

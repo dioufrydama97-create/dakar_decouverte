@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Illustration : Île de Gorée">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4a261"/><stop offset="1" stop-color="#2a9d8f" stop-opacity=".55"/></linearGradient></defs>
+<rect width="800" height="400" fill="url(#g)"/><circle cx="640" cy="95" r="42" fill="#fff" opacity=".6"/><rect y="190" width="800" height="210" fill="#2a9d8f"/>
+<path d="M0 220 Q100 200 200 220 T400 220 T600 220 T800 220 V400 H0Z" fill="#ffffff22"/>
+<path d="M180 260 Q400 120 620 260Z" fill="#6b4f3a"/>
+<rect x="290" y="210" width="60" height="50" fill="#e9c46a"/><rect x="360" y="195" width="70" height="65" fill="#e76f51"/><rect x="440" y="215" width="55" height="45" fill="#8ecae6"/>
+<path d="M290 210 L320 190 L350 210Z M360 195 L395 170 L430 195Z M440 215 L468 195 L495 215Z" fill="#3d2b1f"/></svg>
