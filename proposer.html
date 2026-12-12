@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proposer un lieu | Dakar Découverte</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: { colors: { sable: '#fdf6ec', terre: '#c8553d', ocean: '#0b4f6c' },
+                          fontFamily: { sans: ['ui-sans-serif', 'system-ui', 'Segoe UI', 'Roboto', 'sans-serif'] } } }
+    }
+  </script>
+</head>
+<body class="flex min-h-screen flex-col bg-sable text-slate-800 antialiased">
+  <header class="bg-ocean text-white shadow">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 py-4 sm:flex-row">
+      <a href="index.html" class="text-xl font-bold tracking-tight focus:outline-none focus-visible:ring-2 focus-visible:ring-white">Dakar <span class="text-amber-300">Découverte</span></a>
+      <nav class="flex flex-wrap items-center justify-center gap-1" aria-label="Navigation principale">
+<a href="index.html" class="rounded-full px-4 py-2 text-sm transition focus:outline-none focus-visible:ring-2 focus-visible:ring-white hover:bg-white/20">Accueil</a>
+<a href="lieux.html" class="rounded-full px-4 py-2 text-sm transition focus:outline-none focus-visible:ring-2 focus-visible:ring-white hover:bg-white/20">Les lieux</a>
+<a href="proposer.html" class="rounded-full px-4 py-2 text-sm transition focus:outline-none focus-visible:ring-2 focus-visible:ring-white bg-white/25 font-semibold">Proposer un lieu</a>
+      </nav>
+    </div>
+  </header>
+  <main class="mx-auto w-full max-w-6xl flex-1 px-4 py-8">
+    <div class="mx-auto max-w-2xl">
+      <h1 class="text-3xl font-extrabold text-ocean">Proposer un lieu</h1>
+      <p class="mt-2 text-slate-600">Un endroit à faire découvrir ? Remplissez le formulaire. Les champs marqués d'un <span class="font-bold text-terre">*</span> sont obligatoires.</p>
+
+      <form action="#" method="post" class="mt-8 grid gap-5 rounded-3xl bg-white p-6 shadow sm:p-8">
+        <div>
+          <label for="nom" class="mb-1 block text-sm font-semibold">Nom du lieu <span class="text-terre">*</span></label>
+          <input id="nom" name="nom" type="text" required placeholder="Ex. : Île de Gorée" class="w-full rounded-lg border border-slate-300 bg-white px-4 py-2 transition placeholder:text-slate-400 hover:border-ocean focus:border-ocean focus:outline-none focus:ring-4 focus:ring-ocean/20">
+        </div>
+        <div class="grid gap-5 sm:grid-cols-2">
+          <div>
+            <label for="categorie" class="mb-1 block text-sm font-semibold">Catégorie <span class="text-terre">*</span></label>
+            <select id="categorie" name="categorie" required class="w-full rounded-lg border border-slate-300 bg-white px-4 py-2 transition placeholder:text-slate-400 hover:border-ocean focus:border-ocean focus:outline-none focus:ring-4 focus:ring-ocean/20"><option value="" selected disabled>Choisir…</option><option>Culture</option><option>Nature</option><option>Loisirs</option><option>Gastronomie</option></select>
+          </div>
+          <div>
+            <label for="adresse" class="mb-1 block text-sm font-semibold">Adresse ou zone <span class="text-terre">*</span></label>
+            <input id="adresse" name="adresse" type="text" required placeholder="Ex. : Almadies, Dakar" class="w-full rounded-lg border border-slate-300 bg-white px-4 py-2 transition placeholder:text-slate-400 hover:border-ocean focus:border-ocean focus:outline-none focus:ring-4 focus:ring-ocean/20">
+          </div>
+        </div>
+        <div>
+          <label for="description" class="mb-1 block text-sm font-semibold">Description <span class="text-terre">*</span></label>
+          <textarea id="description" name="description" rows="5" required placeholder="Présentez le lieu en quelques phrases…" class="w-full rounded-lg border border-slate-300 bg-white px-4 py-2 transition placeholder:text-slate-400 hover:border-ocean focus:border-ocean focus:outline-none focus:ring-4 focus:ring-ocean/20"></textarea>
+        </div>
+        <div>
+          <label for="image" class="mb-1 block text-sm font-semibold">Adresse de l'image <span class="font-normal text-slate-500">(facultatif)</span></label>
+          <input id="image" name="image" type="url" placeholder="https://…" class="w-full rounded-lg border border-slate-300 bg-white px-4 py-2 transition placeholder:text-slate-400 hover:border-ocean focus:border-ocean focus:outline-none focus:ring-4 focus:ring-ocean/20">
+        </div>
+        <div>
+          <label for="horaires" class="mb-1 block text-sm font-semibold">Horaires ou indication <span class="text-terre">*</span></label>
+          <input id="horaires" name="horaires" type="text" required placeholder="Ex. : tous les jours de 9 h à 18 h" class="w-full rounded-lg border border-slate-300 bg-white px-4 py-2 transition placeholder:text-slate-400 hover:border-ocean focus:border-ocean focus:outline-none focus:ring-4 focus:ring-ocean/20">
+        </div>
+        <div class="flex flex-col gap-3 sm:flex-row sm:justify-end">
+          <a href="lieux.html" class="rounded-xl border border-slate-300 px-6 py-3 text-center font-semibold text-slate-700 transition hover:bg-slate-100 focus:outline-none focus-visible:ring-4 focus-visible:ring-slate-300">Annuler</a>
+          <button type="submit" class="rounded-xl bg-terre px-6 py-3 font-semibold text-white transition hover:bg-ocean focus:outline-none focus-visible:ring-4 focus-visible:ring-terre/40">Envoyer la proposition</button>
+        </div>
+      </form>
+    </div>
+  </main>
+  <footer class="bg-slate-900 py-6 text-center text-sm text-slate-300">
+    <p>Dakar Découverte, interface statique réalisée avec Tailwind CSS.</p>
+  </footer>
+</body>
+</html>
