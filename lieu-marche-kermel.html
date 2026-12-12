@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marché Kermel | Dakar Découverte</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: { colors: { sable: '#fdf6ec', terre: '#c8553d', ocean: '#0b4f6c' },
+                          fontFamily: { sans: ['ui-sans-serif', 'system-ui', 'Segoe UI', 'Roboto', 'sans-serif'] } } }
+    }
+  </script>
+</head>
+<body class="flex min-h-screen flex-col bg-sable text-slate-800 antialiased">
+  <header class="bg-ocean text-white shadow">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 py-4 sm:flex-row">
+      <a href="index.html" class="text-xl font-bold tracking-tight focus:outline-none focus-visible:ring-2 focus-visible:ring-white">Dakar <span class="text-amber-300">Découverte</span></a>
+      <nav class="flex flex-wrap items-center justify-center gap-1" aria-label="Navigation principale">
+<a href="index.html" class="rounded-full px-4 py-2 text-sm transition focus:outline-none focus-visible:ring-2 focus-visible:ring-white hover:bg-white/20">Accueil</a>
+<a href="lieux.html" class="rounded-full px-4 py-2 text-sm transition focus:outline-none focus-visible:ring-2 focus-visible:ring-white bg-white/25 font-semibold">Les lieux</a>
+<a href="proposer.html" class="rounded-full px-4 py-2 text-sm transition focus:outline-none focus-visible:ring-2 focus-visible:ring-white hover:bg-white/20">Proposer un lieu</a>
+      </nav>
+    </div>
+  </header>
+  <main class="mx-auto w-full max-w-6xl flex-1 px-4 py-8">
+    <a href="lieux.html" class="inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2 text-sm font-semibold text-ocean shadow transition hover:bg-ocean hover:text-white focus:outline-none focus-visible:ring-4 focus-visible:ring-ocean/30">← Retour à la liste</a>
+
+    <article class="mt-6 overflow-hidden rounded-3xl bg-white shadow-lg">
+      <img src="images/marche-kermel.svg" alt="Illustration : Marché Kermel" class="h-56 w-full object-cover sm:h-80 lg:h-96">
+      <div class="grid gap-8 p-6 sm:p-10 lg:grid-cols-3">
+        <div class="space-y-4 lg:col-span-2">
+          <span class="w-fit rounded-full px-3 py-1 text-xs font-semibold bg-amber-100 text-amber-800">Gastronomie</span>
+          <h1 class="text-3xl font-extrabold text-ocean sm:text-4xl">Marché Kermel</h1>
+          <h2 class="sr-only">Description</h2>
+          <p class="leading-relaxed text-slate-700">Construit au début du XXe siècle, le marché Kermel est l&#x27;un des plus anciens marchés couverts de Dakar. Sous sa halle en fer et en briques, on trouve des fruits, des légumes, des épices, du poisson et des fleurs.</p>
+          <p class="leading-relaxed text-slate-700">Autour du marché, de petits restaurants et des étals servent des plats sénégalais comme le thiéboudienne ou le yassa. C&#x27;est un bon endroit pour goûter la cuisine locale et sentir l&#x27;ambiance de la ville.</p>
+          
+        </div>
+        <aside class="space-y-4 rounded-2xl bg-sable p-5 lg:self-start" aria-label="Informations pratiques">
+          <div><h2 class="text-sm font-bold uppercase tracking-wide text-terre">Catégorie</h2><p>Gastronomie</p></div>
+          <div><h2 class="text-sm font-bold uppercase tracking-wide text-terre">Adresse / zone</h2><p>Plateau, Dakar</p></div>
+          <div><h2 class="text-sm font-bold uppercase tracking-wide text-terre">Horaires</h2><p>Ouvert tous les jours, surtout le matin (horaires à confirmer sur place).</p></div>
+        </aside>
+      </div>
+    </article>
+
+    <div class="mt-6">
+      <a href="lieux.html" class="inline-flex items-center rounded-xl bg-terre px-6 py-3 font-semibold text-white transition hover:bg-ocean focus:outline-none focus-visible:ring-4 focus-visible:ring-terre/40">← Retour à la liste des lieux</a>
+    </div>
+  </main>
+  <footer class="bg-slate-900 py-6 text-center text-sm text-slate-300">
+    <p>Dakar Découverte, interface statique réalisée avec Tailwind CSS.</p>
+  </footer>
+</body>
+</html>
