@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Illustration : Pointe des Almadies">
-<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb8500"/><stop offset="1" stop-color="#023047" stop-opacity=".55"/></linearGradient></defs>
-<rect width="800" height="400" fill="url(#g)"/><rect y="230" width="800" height="170" fill="#023047"/>
-<path d="M0 270 Q100 250 200 270 T400 270 T600 270 T800 270" stroke="#fff" stroke-width="5" fill="none" opacity=".45"/>
-<path d="M0 400 V300 Q120 250 230 290 L300 330 L380 400Z" fill="#3d2b1f"/><path d="M230 290 L300 330 L240 340Z" fill="#5a4030"/>
-<circle cx="610" cy="190" r="52" fill="#ffd166"/></svg>

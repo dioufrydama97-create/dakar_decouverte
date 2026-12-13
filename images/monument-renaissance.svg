@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Illustration : Monument de la Renaissance africaine">
-<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e76f51"/><stop offset="1" stop-color="#264653" stop-opacity=".55"/></linearGradient></defs>
-<rect width="800" height="400" fill="url(#g)"/><circle cx="640" cy="95" r="42" fill="#fff" opacity=".6"/><rect y="300" width="800" height="100" fill="#1d3b3f"/>
-<path d="M0 300 Q200 220 400 280 T800 250 V300Z" fill="#2f5d62"/>
-<path d="M320 300 L400 150 L480 300Z" fill="#3d2b1f"/>
-<circle cx="400" cy="120" r="26" fill="#3d2b1f"/><path d="M400 150 L470 230 L455 240 L400 190 L345 240 L330 230Z" fill="#3d2b1f"/></svg>

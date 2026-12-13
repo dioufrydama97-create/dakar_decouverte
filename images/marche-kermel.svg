@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Illustration : Marché Kermel">
-<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e63946"/><stop offset="1" stop-color="#f1c453" stop-opacity=".55"/></linearGradient></defs>
-<rect width="800" height="400" fill="url(#g)"/><circle cx="640" cy="95" r="42" fill="#fff" opacity=".6"/><rect y="300" width="800" height="100" fill="#7a2a2a"/>
-<path d="M210 300 V190 L400 120 L590 190 V300Z" fill="#f1e3c8"/><path d="M210 190 L400 120 L590 190Z" fill="#f1c453"/>
-<rect x="360" y="215" width="80" height="85" fill="#7a2a2a"/>
-<g><circle cx="270" cy="285" r="14" fill="#e63946"/><circle cx="300" cy="288" r="12" fill="#f1c453"/><circle cx="520" cy="285" r="14" fill="#2a9d8f"/><circle cx="550" cy="288" r="12" fill="#e76f51"/></g></svg>
